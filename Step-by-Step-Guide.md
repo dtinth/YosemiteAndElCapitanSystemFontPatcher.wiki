@@ -48,7 +48,7 @@ mkdir -p /tmp/YosemiteSystemFontPatcher && cd /tmp/YosemiteSystemFontPatcher && 
 ![See the results](http://i.imgur.com/IEpLUfh.png)
 
 
-Copy the Resulting Font to ~/Library/Fonts
+4. Copy the Resulting Font to ~/Library/Fonts
 ------------------------------------------
 
 ![Hello Iowan Old Style](http://i.imgur.com/y4w5Aa8.png)
