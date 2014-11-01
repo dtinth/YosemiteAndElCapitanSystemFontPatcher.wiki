@@ -1,7 +1,9 @@
-1. Install Homebrew
+1. Install Homebrew and XQuartz.
 -------------------
 
-Go to <http://brew.sh/>, scroll down to the __Install Homebrew__ section, copy the code and paste that into Terminal.
+Go to <http://brew.sh/>, scroll down to the __Install Homebrew__ section, copy the code and paste that into Terminal. Follow the on-screen instructions.
+
+Also download and install [XQuartz](https://xquartz.macosforge.org/landing/).
 
 
 2. Install FontForge with Python Support
