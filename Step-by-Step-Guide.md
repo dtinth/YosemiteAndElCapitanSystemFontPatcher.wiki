@@ -29,6 +29,18 @@ mkdir -p /tmp/YosemiteSystemFontPatcher && cd /tmp/YosemiteSystemFontPatcher && 
 
 ![Hello](http://i.imgur.com/mGTQpyE.png)
 
+### Notes on fonts to convert.
+
+There are many variants of system fonts: Regular, Bold, Italic, Bold Italic, Medium, Medium Italic, Light, Thin, Ultra Light, and Heavy. For best results, you should convert all of them.
+
+Otherwise, it is recommended that you convert at least these 3 fonts, as they are mostly used:
+
+- System Font Regular
+- System Font Bold
+- System Font Medium P4
+
+### First, let's convert a "Regular" font.
+
 ![Select a font file](http://i.imgur.com/JYMcRqC.png)
 
 ![Select a source font](http://i.imgur.com/NL3dIDq.png)
@@ -37,6 +49,8 @@ mkdir -p /tmp/YosemiteSystemFontPatcher && cd /tmp/YosemiteSystemFontPatcher && 
 
 ![Converted](http://i.imgur.com/noeP22B.png)
 
+### Then, let's convert more fonts.
+
 ![Let's convert more fonts](http://i.imgur.com/4kQf44w.png)
 
 ![Select another source font](http://i.imgur.com/id26J5q.png)
@@ -44,6 +58,8 @@ mkdir -p /tmp/YosemiteSystemFontPatcher && cd /tmp/YosemiteSystemFontPatcher && 
 ![Select another target font](http://i.imgur.com/e0GWA4i.png)
 
 ![Converted](http://i.imgur.com/noeP22B.png)
+
+### Repeat until all fonts are patched
 
 ![Now press cancel](http://i.imgur.com/4kQf44w.png)
 
