@@ -66,7 +66,9 @@ Otherwise, it is recommended that you convert at least these 3 fonts, as they ar
 ![See the results](http://i.imgur.com/IEpLUfh.png)
 
 
-4. Copy the Resulting Font to ~/Library/Fonts
+4. Copy the Resulting Font to /Library/Fonts
 ------------------------------------------
 
 ![Hello Iowan Old Style](http://i.imgur.com/y4w5Aa8.png)
+
+__Note!__ Copy to /Library/Fonts in your Macintosh HD, not your home folder. See issue #16 for more details.
