@@ -71,4 +71,4 @@ Otherwise, it is recommended that you convert at least these 3 fonts, as they ar
 
 ![Hello Iowan Old Style](http://i.imgur.com/y4w5Aa8.png)
 
-__Note!__ Copy to /Library/Fonts in your Macintosh HD, not your home folder. See issue #16 for more details.
+__Note!__ Copy to /Library/Fonts in your Macintosh HD, not your home folder. See [issue #16](https://github.com/dtinth/YosemiteSystemFontPatcher/issues/16) for more details.
